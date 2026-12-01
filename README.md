@@ -50,6 +50,8 @@ This is by far the largest group, so it is divided further.
   Various fairing algorithm tests, based on CL-NURBS
 - [class-a-curves](https://github.com/salvipeter/class-a-curves/):
   Testing various curve representations.
+- [dbus-framework](https://github.com/salvipeter/dbus-framework/):
+  A fork of [geo-framework](https://github.com/salvipeter/geo-framework/) controllable with DBus.
 - [discrete-clothoids](https://github.com/salvipeter/discrete-clothoids/):
   Test implementation of discrete clothoid curves
 - [ekcurves](https://github.com/salvipeter/ekcurves/):
