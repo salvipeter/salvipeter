@@ -246,6 +246,7 @@ This is by far the largest group, so it is divided further.
   - [advent2023](https://github.com/salvipeter/advent2023/) (in Tcl)
   - [advent2024](https://github.com/salvipeter/advent2024/) (in 25 different languages)
   - [advent2025](https://github.com/salvipeter/advent2025/) (in Janet & OCaml+Containers)
+  - [advent2026](https://github.com/salvipeter/advent2026/) (in Uiua & BQN)
 - [aqua](https://github.com/salvipeter/aqua/):
   AquaQ Challenge Hub solutions
 - [icfp2014](https://github.com/salvipeter/icfp2014/):
